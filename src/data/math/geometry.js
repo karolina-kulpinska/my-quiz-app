@@ -1,0 +1,122 @@
+export const geometry = [
+    {
+      id: "m_geo_1",
+      question: "Ile stopni ma suma kątów w trójkącie?",
+      options: ["90", "180", "270", "360"],
+      answer: "180",
+    },
+    {
+      id: "m_geo_2",
+      question: "Jak nazywa się trójkąt, który ma wszystkie boki równej długości?",
+      options: ["Równoramienny", "Równoboczny", "Prostokątny", "Różnoboczny"],
+      answer: "Równoboczny",
+    },
+    {
+      id: "m_geo_3",
+      question: "Ile przekątnych ma kwadrat?",
+      options: ["1", "2", "3", "4"],
+      answer: "2",
+    },
+    {
+      id: "m_geo_4",
+      question: "Wzór na pole kwadratu o boku 'a' to:",
+      options: ["a * 2", "a + a", "a * a", "4 * a"],
+      answer: "a * a",
+    },
+    {
+      id: "m_geo_5",
+      question: "Jak nazywa się najdłuższy bok w trójkącie prostokątnym?",
+      options: ["Przyprostokątna", "Przeciwprostokątna", "Podstawa", "Wysokość"],
+      answer: "Przeciwprostokątna",
+    },
+    {
+      id: "m_geo_6",
+      question: "Ile stopni ma kąt prosty?",
+      options: ["45", "60", "90", "180"],
+      answer: "90",
+    },
+    {
+      id: "m_geo_7",
+      question: "Która figura ma wszystkie boki równe, ale kąty niekoniecznie proste?",
+      options: ["Prostokąt", "Trapez", "Romb", "Deltoid"],
+      answer: "Romb",
+    },
+    {
+      id: "m_geo_8",
+      question: "Suma kątów w dowolnym czworokącie wynosi:",
+      options: ["180", "270", "360", "540"],
+      answer: "360",
+    },
+    {
+      id: "m_geo_9",
+      question: "Co jest dłuższą częścią koła: promień czy średnica?",
+      options: ["Promień", "Średnica", "Są równe", "To zależy od koła"],
+      answer: "Średnica",
+    },
+    {
+      id: "m_geo_10",
+      question: "Jak nazywa się odcinek łączący środek koła z dowolnym punktem na okręgu?",
+      options: ["Cięciwa", "Średnica", "Promień", "Styczna"],
+      answer: "Promień",
+    },
+    {
+      id: "m_geo_11",
+      question: "Ile boków ma sześciokąt foremny?",
+      options: ["5", "6", "7", "8"],
+      answer: "6",
+    },
+    {
+      id: "m_geo_12",
+      question: "Jak nazywamy kąt, który ma więcej niż 90 stopni, ale mniej niż 180?",
+      options: ["Ostry", "Prosty", "Rozwarty", "Pełny"],
+      answer: "Rozwarty",
+    },
+    {
+      id: "m_geo_13",
+      question: "Czy każdy kwadrat jest prostokątem?",
+      options: ["Tak", "Nie", "Tylko jeśli ma boki równe 1", "Nie, to prostokąt jest kwadratem"],
+      answer: "Tak",
+    },
+    {
+      id: "m_geo_14",
+      question: "Który wzór opisuje twierdzenie Pitagorasa?",
+      options: ["E=mc2", "a+b=c", "a2 + b2 = c2", "2a + 2b = c"],
+      answer: "a2 + b2 = c2",
+    },
+    {
+      id: "m_geo_15",
+      question: "Jak nazywa się czworokąt, który ma przynajmniej jedną parę boków równoległych?",
+      options: ["Deltoid", "Trapez", "Równoległobok", "Romb"],
+      answer: "Trapez",
+    },
+    {
+      id: "m_geo_16",
+      question: "Ile wierzchołków ma sześcian?",
+      options: ["4", "6", "8", "12"],
+      answer: "8",
+    },
+    {
+      id: "m_geo_17",
+      question: "Co to jest liczba Pi (π) w przybliżeniu?",
+      options: ["2.14", "3.14", "4.14", "1.14"],
+      answer: "3.14",
+    },
+    {
+      id: "m_geo_18",
+      question: "Jak nazywa się trójkąt, który ma dwa boki tej samej długości?",
+      options: ["Równoboczny", "Prostokątny", "Równoramienny", "Ostrokątny"],
+      answer: "Równoramienny",
+    },
+    {
+      id: "m_geo_19",
+      question: "Jaką figurę otrzymamy, przecinając stożek płaszczyzną równoległą do podstawy?",
+      options: ["Kwadrat", "Trójkąt", "Koło", "Elipsę"],
+      answer: "Koło",
+    },
+    {
+      id: "m_geo_20",
+      question: "Ile ścian ma czworościan foremny?",
+      options: ["3", "4", "5", "6"],
+      answer: "4",
+    }
+  ];
