@@ -4,7 +4,7 @@ import { categoriesData } from "./Categories/categoriesData"
 
 function* fetchQuizzesHandler() {
   try {
-    yield delay(1000); 
+    yield delay(100); 
     yield put(fetchQuizzesSuccess(categoriesData));
   } catch (error) {
     yield put(fetchQuizzesError());

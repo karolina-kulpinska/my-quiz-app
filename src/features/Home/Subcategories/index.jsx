@@ -9,7 +9,7 @@ function Subcategories({ subcategories, onSelect }) {
       {subcategories.map((sub) => (
         <S.SubcategoryButton 
           key={sub.id} 
-          onClick={() => onSelect(sub.name)}
+          onClick={() => onSelect(sub.key ?? sub.name)}
         >
           {sub.name}
         </S.SubcategoryButton>

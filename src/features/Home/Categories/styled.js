@@ -39,6 +39,16 @@ export const CategoryCard = styled.div`
     transform: scale(1.02);
   `}
 
+  ${({ $isCustom, theme }) => $isCustom && css`
+    border-style: dashed;
+    background: linear-gradient(135deg, #f0fff4 0%, #e6fffa 100%);
+  `}
+
+  ${({ $isProgress, theme }) => $isProgress && css`
+    border-style: dashed;
+    background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+  `}
+
   @media (max-width: ${({ theme }) => theme.breakpoints.sm}) {
     padding: ${({ theme }) => theme.spacing(2)};
     border-radius: 12px;

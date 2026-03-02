@@ -5,5 +5,4 @@ export const vocabulary = [
       answer: "Quick",
       explanation: "'Quick' i 'fast' oznaczają dużą prędkość. 'Slow' to przeciwieństwo."
     },
-    // ... więcej słówek
   ];

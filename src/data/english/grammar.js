@@ -5,5 +5,4 @@ export const grammar = [
       answer: "since",
       explanation: "'Since' używamy z konkretnym punktem w czasie. 'For' z przedziałem czasowym."
     },
-    // ... więcej pytań z gramatyki
   ];

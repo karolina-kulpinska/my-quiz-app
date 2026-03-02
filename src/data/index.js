@@ -1,7 +1,33 @@
-import { math } from "./math";
-// import { languages } from "./languages"; // Tutaj dodasz kolejne foldery w przyszłości
+import { math } from "./math"
+import { flags } from "./flags"
+import { historia } from "./historia"
+import { lektury } from "./lektury"
+import { jezyk_polski } from "./jezyk_polski"
+import { anatomia } from "./anatomia"
+import { bezpieczenstwo } from "./bezpieczenstwo"
+import { granice_panstw } from "./granice_panstw"
+import { biologia } from "./biologia"
+import { informatyka } from "./informatyka"
+import { polscy_noblisci } from "./polscy_noblisci"
+import { wynalazcy } from "./wynalazcy"
+import { angielski } from "./angielski"
+import { hiszpanski } from "./hiszpanski"
+import { fizyka } from "./fizyka"
 
 export const questionsDatabase = {
-  1: math, // ID 1 z Twojego categoriesData.js (Matematyka)
-  // 2: languages,
-};
+  1: math,
+  flags,
+  historia,
+  lektury,
+  jezyk_polski,
+  anatomia,
+  bezpieczenstwo,
+  granice_panstw,
+  biologia,
+  informatyka,
+  polscy_noblisci,
+  wynalazcy,
+  angielski,
+  hiszpanski,
+  fizyka,
+}

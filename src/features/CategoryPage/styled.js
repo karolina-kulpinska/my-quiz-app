@@ -59,7 +59,7 @@ export const Title = styled.h1`
 export const SubTitle = styled.h3`
   text-align: center;
   margin-bottom: ${({ theme }) => theme.spacing(3)};
-  color: #4a5568;
+  color: ${({ theme }) => theme.colors.gray};
   font-weight: 600;
 `
 
@@ -69,11 +69,12 @@ export const Content = styled.div`
 `
 
 export const AllAction = styled.div`
-  background: white;
+  background: ${({ theme }) => theme.colors.surface};
   padding: ${({ theme }) => theme.spacing(6)};
   border-radius: 24px;
   text-align: center;
-  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+  box-shadow: ${({ theme }) => theme.shadows.lg};
+  border: 1px solid ${({ theme }) => theme.colors.grayLight};
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -82,24 +83,25 @@ export const AllAction = styled.div`
 
 export const StartBtn = styled.button`
   background: ${({ theme }) => theme.colors.primary};
-  color: white;
+  color: ${({ theme }) => theme.colors.white};
   border: none;
   padding: ${({ theme }) => theme.spacing(2)} ${({ theme }) => theme.spacing(8)};
   border-radius: 50px;
   font-size: 1.3rem;
   font-weight: 800;
   cursor: pointer;
-  box-shadow: 0 4px 15px ${({ theme }) => theme.colors.primary}44;
-  transition: transform 0.2s;
+  box-shadow: ${({ theme }) => theme.shadows.sm}, 0 4px 15px rgba(42, 157, 143, 0.35);
+  transition: all 0.25s ease;
 
   &:hover {
-    transform: scale(1.05);
+    transform: scale(1.05) translateY(-2px);
+    box-shadow: ${({ theme }) => theme.shadows.glow};
   }
 `
 
 export const Description = styled.p`
   font-size: 1.1rem;
-  color: #4a5568;
+  color: ${({ theme }) => theme.colors.gray};
   line-height: 1.6;
   margin-bottom: ${({ theme }) => theme.spacing(2)};
   text-align: center;

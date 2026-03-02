@@ -1,21 +1,44 @@
 import React from "react"
 import { useNavigate } from "react-router-dom"
 import { useSelector, useDispatch } from "react-redux"
-import { selectCategories, selectCategory } from "../homeSlice"
+import { selectCategories, selectCategory, selectQuizResults } from "../homeSlice"
 import * as S from "./styled"
 
 function Categories() {
   const navigate = useNavigate();
   const dispatch = useDispatch();
-  const categories = useSelector(selectCategories);
+  const categories = useSelector(selectCategories)
+  const quizResults = useSelector(selectQuizResults)
 
   const handleCategoryClick = (id) => {
-    dispatch(selectCategory(id)); // Zapisujemy w Reduxie dla Sagi
-    navigate(`/category/${id}`);   // Przechodzimy na nową stronę
+    dispatch(selectCategory(id));
+    navigate(`/category/${id}`);
   };
+
+  const handleCustomQuizClick = () => {
+    navigate('/custom-quiz')
+  }
+
+  const handleProgressClick = () => {
+    navigate('/progress')
+  }
 
   return (
     <S.CategoriesGrid>
+      <S.CategoryCard $isCustom onClick={handleCustomQuizClick}>
+        <S.CategoryIcon>🎯</S.CategoryIcon>
+        <S.CategoryTitle>Quiz własny</S.CategoryTitle>
+        <S.CategoryInfo>Wybierz kategorie i liczbę pytań</S.CategoryInfo>
+      </S.CategoryCard>
+      <S.CategoryCard $isProgress onClick={handleProgressClick}>
+        <S.CategoryIcon>📊</S.CategoryIcon>
+        <S.CategoryTitle>Postępy</S.CategoryTitle>
+        <S.CategoryInfo>
+          {quizResults.length > 0
+            ? `${quizResults.length} ostatnich wyników`
+            : 'Ostatnie wyniki quizów'}
+        </S.CategoryInfo>
+      </S.CategoryCard>
       {categories.map((category) => (
         <S.CategoryCard 
           key={category.id}

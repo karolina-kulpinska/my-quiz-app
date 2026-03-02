@@ -1,13 +1,14 @@
 import React, { useState } from 'react'
-import { useSelector } from 'react-redux'
+import { useSelector, useDispatch } from 'react-redux'
 import { useNavigate } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
-import { selectCurrentQuiz } from '../Home/homeSlice'
+import { selectCurrentQuiz, selectQuizMeta } from '../Home/homeSlice'
 import * as S from './styled'
 
 function Quiz() {
   const navigate = useNavigate()
   const questions = useSelector(selectCurrentQuiz)
+  const quizMeta = useSelector(selectQuizMeta)
 
   const [currentIndex, setCurrentIndex] = useState(0)
   const [score, setScore] = useState(0)
@@ -28,6 +29,7 @@ function Quiz() {
     const isCorrect = option === currentQuestion.answer
     const answerData = {
       question: currentQuestion.question,
+      flagCode: currentQuestion.flagCode,
       userAnswer: option,
       correctAnswer: currentQuestion.answer,
       explanation: currentQuestion.explanation,
@@ -50,10 +52,11 @@ function Quiz() {
             score: isCorrect ? score + 1 : score,
             total: questions.length,
             history: newHistory,
+            categoryLabel: quizMeta?.categoryLabel || 'Quiz',
           },
         })
       }
-    }, 2500) 
+    }, 1000) 
   }
 
   const getStatus = (option) => {
@@ -91,7 +94,18 @@ function Quiz() {
             exit={{ x: -50, opacity: 0 }}
             transition={{ duration: 0.3 }}
           >
-            <S.QuestionText>{currentQuestion.question}</S.QuestionText>
+            {currentQuestion.flagCode ? (
+              <S.FlagQuestionWrapper>
+                <S.FlagImage
+                  src={`https://cdn.jsdelivr.net/gh/lipis/flag-icons@6.6.6/flags/4x3/${currentQuestion.flagCode}.svg`}
+                  alt="Flaga"
+                  loading="eager"
+                />
+                <S.FlagQuestionText>{currentQuestion.question}</S.FlagQuestionText>
+              </S.FlagQuestionWrapper>
+            ) : (
+              <S.QuestionText>{currentQuestion.question}</S.QuestionText>
+            )}
             <S.OptionsGrid>
               {currentQuestion.options.map((option, index) => (
                 <S.OptionButton

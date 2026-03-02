@@ -1,7 +1,10 @@
 export const theme = {
   colors: {
     primary: "#2A9D8F",
+    primaryLight: "#3DB8A8",
+    primaryDark: "#1E7A6F",
     secondary: "#E9C46A",
+    secondaryLight: "#F4D98A",
     background: "#F4F1DE",
     surface: "#FFFFFF",
     text: "#264653",
@@ -19,6 +22,16 @@ export const theme = {
     grayLight: "#edf2f7",
     grayMedium: "#e2e8f0",
     grayDark: "#cbd5e0",
+  },
+  shadows: {
+    sm: "0 2px 8px rgba(38, 70, 83, 0.06)",
+    md: "0 4px 20px rgba(38, 70, 83, 0.08)",
+    lg: "0 8px 30px rgba(38, 70, 83, 0.12)",
+    xl: "0 12px 40px rgba(38, 70, 83, 0.15)",
+    glow: "0 0 30px rgba(42, 157, 143, 0.25)",
+    glowHover: "0 0 40px rgba(42, 157, 143, 0.35)",
+    card: "0 4px 20px rgba(38, 70, 83, 0.08), 0 1px 3px rgba(0, 0, 0, 0.04)",
+    cardHover: "0 12px 40px rgba(38, 70, 83, 0.15), 0 0 25px rgba(42, 157, 143, 0.2)",
   },
   breakpoints: {
     xs: "320px",

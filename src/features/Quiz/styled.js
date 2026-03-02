@@ -77,14 +77,47 @@ export const AnimatedCard = styled(motion.div)`
   background: ${({ theme }) => theme.colors.surface};
   padding: ${({ theme }) => theme.spacing(4)};
   border-radius: 20px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  box-shadow: ${({ theme }) => theme.shadows.card};
+  border: 1px solid ${({ theme }) => theme.colors.grayLight};
   width: 100%;
+`
+
+export const FlagQuestionWrapper = styled.div`
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: ${({ theme }) => theme.spacing(3)};
+`
+
+export const FlagImage = styled.img`
+  width: 100%;
+  max-width: 180px;
+  min-height: 70px;
+  aspect-ratio: 4/3;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(38, 70, 83, 0.25), 0 0 0 2px rgba(38, 70, 83, 0.15);
+  margin-bottom: ${({ theme }) => theme.spacing(2)};
+  border: 2px solid ${({ theme }) => theme.colors.grayDark};
+
+  @media (max-width: 576px) {
+    max-width: 140px;
+    min-height: 55px;
+  }
+`
+
+export const FlagQuestionText = styled.p`
+  font-size: 1.1rem;
+  color: ${({ theme }) => theme.colors.text};
+  margin: 0;
+  font-weight: 600;
 `
 
 export const QuestionText = styled.h2`
   font-size: 1.25rem;
   color: ${({ theme }) => theme.colors.text};
   margin-bottom: ${({ theme }) => theme.spacing(4)};
+  text-align: center;
 `
 
 export const OptionsGrid = styled.div`
@@ -101,8 +134,14 @@ export const OptionButton = styled.button`
   font-weight: 600;
   cursor: pointer;
   text-align: left;
-  transition: 0.2s;
+  transition: all 0.2s ease;
   color: ${({ theme }) => theme.colors.text};
+  box-shadow: ${({ theme }) => theme.shadows.sm};
+
+  &:hover:not(:disabled) {
+    border-color: ${({ theme }) => theme.colors.primary};
+    box-shadow: 0 0 0 1px ${({ theme }) => theme.colors.primary}40;
+  }
 
   &:disabled {
     cursor: default;
@@ -137,7 +176,7 @@ export const ExplanationWrapper = styled(motion.div)`
   margin-top: ${({ theme }) => theme.spacing(3)};
   padding-top: ${({ theme }) => theme.spacing(2)};
   border-top: 1px solid ${({ theme }) => theme.colors.grayLight};
-  overflow: hidden; /* Potrzebne do animacji height */
+  overflow: hidden;
   text-align: left;
 `
 

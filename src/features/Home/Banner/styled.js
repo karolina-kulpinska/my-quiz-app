@@ -5,8 +5,9 @@ export const BannerWrapper = styled.header`
   padding: ${({ theme }) => theme.spacing(8)} ${({ theme }) => theme.spacing(4)};
   background: linear-gradient(
     135deg,
-    ${({ theme }) => theme.colors.primary} 0%,
-    ${({ theme }) => theme.colors.primaryLight || "#4caf50"} 100%
+    ${({ theme }) => theme.colors.primaryDark} 0%,
+    ${({ theme }) => theme.colors.primary} 50%,
+    ${({ theme }) => theme.colors.primaryLight} 100%
   );
   color: white;
   display: flex;
@@ -14,7 +15,7 @@ export const BannerWrapper = styled.header`
   align-items: center;
   justify-content: center;
   text-align: center;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 8px 30px rgba(38, 70, 83, 0.2), 0 0 40px rgba(42, 157, 143, 0.15);
 `
 
 export const Title = styled.h1`
