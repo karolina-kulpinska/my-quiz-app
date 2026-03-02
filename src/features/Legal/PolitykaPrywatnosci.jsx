@@ -12,66 +12,49 @@ function PolitykaPrywatnosci() {
         <S.Title>Polityka prywatności aplikacji QuizY</S.Title>
 
         <S.Section>
-          <S.SectionTitle>1. Wprowadzenie</S.SectionTitle>
+          <S.SectionTitle>1. Informacje ogólne</S.SectionTitle>
           <S.Paragraph>
-            Niniejsza polityka prywatności opisuje zasady przetwarzania danych w związku z korzystaniem z aplikacji QuizY. Aplikacja jest udostępniana bezpłatnie i ma charakter edukacyjny.
+            1.1. Niniejsza polityka opisuje zasady przetwarzania danych w związku z korzystaniem z aplikacji QuizY, dostarczanej przez KlaraQueen.
+          </S.Paragraph>
+          <S.Paragraph>
+            1.2. Korzystając z Aplikacji, użytkownik potwierdza zapoznanie się z niniejszą polityką i akceptuje jej postanowienia.
           </S.Paragraph>
         </S.Section>
 
         <S.Section>
-          <S.SectionTitle>2. Dane przetwarzane przez Aplikację</S.SectionTitle>
+          <S.SectionTitle>2. Przetwarzanie danych</S.SectionTitle>
           <S.Paragraph>
-            2.1. Aplikacja nie zbiera ani nie przekazuje żadnych danych osobowych użytkownika na serwery zewnętrzne.
+            2.1. Brak zbierania danych osobowych: Aplikacja nie zbiera, nie przechowuje ani nie przesyła żadnych danych osobowych użytkownika (takich jak imię, nazwisko czy numer telefonu) na zewnętrzne serwery Administratora.
           </S.Paragraph>
           <S.Paragraph>
-            2.2. Jedynymi danymi przechowywanymi przez Aplikację są informacje zapisywane lokalnie w przeglądarce użytkownika (np. wyniki quizów, postępy, preferencje). Te dane pozostają wyłącznie na urządzeniu użytkownika i nie są wysyłane poza nie.
-          </S.Paragraph>
-          <S.Paragraph>
-            2.3. Aplikacja nie wykorzystuje plików cookies w celach śledzenia ani profilowania.
+            2.2. Dane lokalne: Informacje o wynikach quizów i postępach są zapisywane wyłącznie lokalnie w pamięci urządzenia. Usunięcie aplikacji trwale usuwa te dane.
           </S.Paragraph>
         </S.Section>
 
         <S.Section>
-          <S.SectionTitle>3. Dane techniczne</S.SectionTitle>
+          <S.SectionTitle>3. Usługi podmiotów trzecich (Reklamy)</S.SectionTitle>
           <S.Paragraph>
-            3.1. Hosting lub dostawca usług może rejestrować standardowe dane techniczne (np. adres IP, typ przeglądarki) zgodnie ze swoją polityką. Szczegóły znajdują się w dokumentacji danego usługodawcy.
+            3.1. Aplikacja korzysta z usług reklamowych (np. Google AdMob). Dostawcy ci mogą zbierać dane techniczne (identyfikatory reklamowe, adres IP) w celu personalizacji treści.
+          </S.Paragraph>
+          <S.Paragraph>
+            3.2. Użytkownik może zarządzać ustawieniami prywatności reklam w ustawieniach swojego urządzenia.
           </S.Paragraph>
         </S.Section>
 
         <S.Section>
-          <S.SectionTitle>4. Kontakt w sprawach prywatności</S.SectionTitle>
+          <S.SectionTitle>4. Kontakt</S.SectionTitle>
           <S.Paragraph>
-            4.1. W sprawach związanych z przetwarzaniem danych osobowych lub niniejszą polityką prywatności można skontaktować się z administratorem:
+            4.1. Administratorem danych w zakresie działania aplikacji jest KlaraQueen.
           </S.Paragraph>
           <S.Paragraph>
-            <strong>Dane administratora:</strong> [Wpisz tutaj swoje dane: imię i nazwisko lub nazwa, adres e-mail, ewentualnie adres]
-          </S.Paragraph>
-          <S.Paragraph>
-            4.2. Administrator odpowiada na zapytania w rozsądnym terminie.
+            4.2. Kontakt w sprawach prywatności: kontakt.klaraqueen@gmail.com.
           </S.Paragraph>
         </S.Section>
 
         <S.Section>
-          <S.SectionTitle>5. Prawa użytkownika</S.SectionTitle>
+          <S.SectionTitle>5. Zmiany polityki</S.SectionTitle>
           <S.Paragraph>
-            5.1. Ponieważ Aplikacja nie zbiera danych osobowych na serwerach, użytkownik może w dowolnym momencie usunąć dane zapisane lokalnie poprzez wyczyszczenie pamięci przeglądarki lub danych witryny.
-          </S.Paragraph>
-          <S.Paragraph>
-            5.2. W przypadku gdyby dane były przetwarzane w sposób objęty RODO, użytkownik ma prawo do dostępu, sprostowania, usunięcia i ograniczenia przetwarzania oraz do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych.
-          </S.Paragraph>
-        </S.Section>
-
-        <S.Section>
-          <S.SectionTitle>6. Zmiany polityki</S.SectionTitle>
-          <S.Paragraph>
-            6.1. Administrator może aktualizować niniejszą politykę prywatności. Aktualna wersja jest zawsze dostępna w Aplikacji. Zmiany wchodzą w życie z chwilą ich publikacji.
-          </S.Paragraph>
-        </S.Section>
-
-        <S.Section>
-          <S.SectionTitle>7. Wersja dokumentu</S.SectionTitle>
-          <S.Paragraph>
-            Obowiązująca wersja polityki prywatności: marzec 2025.
+            5.1. Administrator zastrzega sobie prawo do aktualizacji polityki. Zmiany wchodzą w życie z chwilą ich publikacji.
           </S.Paragraph>
         </S.Section>
       </S.ContentWrapper>
