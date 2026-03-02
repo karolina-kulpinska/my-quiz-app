@@ -1,6 +1,7 @@
 import React from "react"
 import { useNavigate } from "react-router-dom"
 import * as S from "./styled"
+import AdUnlock from "./AdUnlock"
 
 function Footer() {
   const navigate = useNavigate()
@@ -9,9 +10,16 @@ function Footer() {
   return (
     <S.FooterWrapper>
       <S.FooterContent>
+        <AdUnlock />
         <S.FooterLinks>
           <S.FooterLink onClick={() => navigate('/progress')}>
             📊 Postępy
+          </S.FooterLink>
+          <S.FooterLink onClick={() => navigate('/regulamin')}>
+            Regulamin
+          </S.FooterLink>
+          <S.FooterLink onClick={() => navigate('/polityka-prywatnosci')}>
+            Polityka prywatności
           </S.FooterLink>
         </S.FooterLinks>
         <S.DeviceStatus>Dane przechowywane lokalnie na urządzeniu</S.DeviceStatus>

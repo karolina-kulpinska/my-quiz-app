@@ -9,7 +9,7 @@ import * as S from './styled'
 
 const FLAG_CDN = 'https://cdn.jsdelivr.net/gh/lipis/flag-icons@6.6.6/flags/4x3'
 
-const CATEGORY_ICONS = { flags: '🏳️', historia: '📜', lektury: '📚', jezyk_polski: '✏️', anatomia: '🦴', bezpieczenstwo: '🛡️', granice_panstw: '🗺️', biologia: '🧬', informatyka: '💻', polscy_noblisci: '🏆', wynalazcy: '🔧', angielski: '🇬🇧', hiszpanski: '🇪🇸', fizyka: '⚛️' }
+const CATEGORY_ICONS = { flags: '🏳️', historia: '📜', lektury: '📚', jezyk_polski: '✏️', anatomia: '🦴', bezpieczenstwo: '🛡️', granice_panstw: '🗺️', biologia: '🧬', informatyka: '💻', polscy_noblisci: '🏆', wynalazcy: '🔧', angielski: '🇬🇧', hiszpanski: '🇪🇸', fizyka: '⚛️', chemia: '🧪' }
 
 function getItemId(q) {
   return q.id || q.flagCode || q.answer

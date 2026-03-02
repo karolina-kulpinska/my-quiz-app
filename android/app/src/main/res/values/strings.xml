@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">QuizY</string>
+    <string name="title_activity_main">QuizY</string>
+    <string name="package_name">com.quizy.app</string>
+    <string name="custom_url_scheme">com.quizy.app</string>
+    <string name="admob_app_id">ca-app-pub-4015948858765595~1542266356</string>
+</resources>

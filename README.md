@@ -1,16 +1,56 @@
-# React + Vite
+# QuizY – Twoja wiedza w jednym miejscu
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**QuizY** to nowoczesna aplikacja quizowa, która łączy naukę z zabawą. Tysiące pytań z różnych dziedzin, śledzenie postępów i możliwość tworzenia własnych quizów – wszystko w jednej, intuicyjnej aplikacji.
 
-Currently, two official plugins are available:
+## Co znajdziesz w QuizY?
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **5000+ pytań** w kilkunastu kategoriach
+- **Tryb nauki** – przeglądaj pytania przed quizem
+- **Quiz własny** – wybierz kategorię, podkategorię i liczbę pytań (10, 15, 20 lub 50)
+- **Postępy** – historia wyników, statystyki i rozwijane szczegóły każdego quizu
+- **Zapis lokalny** – wyniki i ustawienia zapisują się automatycznie
 
-## React Compiler
+## Kategorie
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Kategoria | Opis |
+|-----------|------|
+| 🏳️ Flagi | Rozpoznawanie flag państw – Europa i świat |
+| 📜 Historia | Starożytność, średniowiecze, wojny światowe, rewolucje |
+| 📚 Lektury | Balladyna, Dziady, Pan Tadeusz, Quo vadis i inne |
+| ✏️ Język Polski | Gramatyka, ortografia, interpunkcja, fleksja |
+| 🦴 Anatomia | Szkielet, mięśnie, układy narządów |
+| 🛡️ Bezpieczeństwo | Sieć, pierwsza pomoc, ruch drogowy, zagrożenia |
+| 🗺️ Granice państw | Sąsiedzi, geografia polityczna, rekordy |
+| 🧬 Biologia | Komórka, genetyka, ekologia, botanika |
+| 💻 Informatyka | Programowanie, sieci, bazy danych, algorytmy |
+| 🏆 Polscy nobliści | Literatura, pokój, fizyka, chemia |
+| 🔧 Wynalazcy | Transport, medycyna, technologia |
+| 🇬🇧 Angielski | Gramatyka, słownictwo, phrasal verbs |
+| 🇪🇸 Hiszpański | Gramatyka, słownictwo, zwroty |
+| ⚛️ Fizyka | Mechanika, elektryczność, termodynamika, optyka |
+| 🧪 Chemia | Budowa atomu, układ okresowy, reakcje, stechiometria |
 
-## Expanding the ESLint configuration
+## Technologie
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React 19 + Vite 7
+- Redux Toolkit + Redux Saga
+- React Router
+- Styled Components
+- Framer Motion
+
+## Uruchomienie
+
+```bash
+npm install
+npm run dev
+```
+
+Build produkcyjny:
+
+```bash
+npm run build
+```
+
+---
+
+*QuizY – ucz się, sprawdzaj się, rozwijaj.*

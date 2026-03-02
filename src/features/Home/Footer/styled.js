@@ -4,10 +4,10 @@ export const FooterWrapper = styled.footer`
   width: 100%;
   background: ${({ theme }) => theme.colors.surface};
   border-top: 1px solid ${({ theme }) => theme.colors.grayLight};
-  padding: ${({ theme }) => theme.spacing(6)} ${({ theme }) => theme.spacing(4)};
+  padding: ${({ theme }) => theme.spacing(3)} ${({ theme }) => theme.spacing(4)};
   margin-top: auto;
   text-align: center;
-  box-shadow: 0 -4px 20px rgba(38, 70, 83, 0.06);
+  box-shadow: 0 -2px 12px rgba(38, 70, 83, 0.04);
 `
 
 export const FooterContent = styled.div`
@@ -15,20 +15,21 @@ export const FooterContent = styled.div`
   margin: 0 auto;
   display: flex;
   flex-direction: column;
-  gap: ${({ theme }) => theme.spacing(2)};
+  gap: ${({ theme }) => theme.spacing(1.5)};
 `
 
 export const FooterLinks = styled.div`
   display: flex;
   justify-content: center;
-  gap: ${({ theme }) => theme.spacing(4)};
+  flex-wrap: wrap;
+  gap: ${({ theme }) => theme.spacing(2)} ${({ theme }) => theme.spacing(3)};
 `
 
 export const FooterLink = styled.button`
   background: none;
   border: none;
   color: ${({ theme }) => theme.colors.primary};
-  font-size: 0.95rem;
+  font-size: 0.8rem;
   font-weight: 600;
   cursor: pointer;
   padding: 0;
@@ -40,15 +41,55 @@ export const FooterLink = styled.button`
 `
 
 export const Copyright = styled.p`
-  font-size: 0.9rem;
+  font-size: 0.75rem;
   color: ${({ theme }) => theme.colors.gray};
   margin: 0;
 `
 
 export const DeviceStatus = styled.span`
+  font-size: 0.7rem;
+  color: ${({ theme }) => theme.colors.gray};
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: 0.3px;
+`
+
+export const UnlockSection = styled.div`
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: ${({ theme }) => theme.spacing(1)};
+`
+
+export const UnlockText = styled.span`
   font-size: 0.75rem;
-  color: ${({ theme }) => theme.colors.primary};
+  color: ${({ theme }) => theme.colors.gray};
+`
+
+export const UnlockBtn = styled.button`
+  font-size: 0.8rem;
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 1px;
+  color: ${({ theme }) => theme.colors.primary};
+  background: rgba(42, 157, 143, 0.15);
+  border: 1px solid ${({ theme }) => theme.colors.primary};
+  padding: ${({ theme }) => theme.spacing(1)} ${({ theme }) => theme.spacing(3)};
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+
+  &:hover:not(:disabled) {
+    background: ${({ theme }) => theme.colors.primary};
+    color: white;
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+`
+
+export const UnlockBadge = styled.span`
+  font-size: 0.75rem;
+  color: ${({ theme }) => theme.colors.success};
+  font-weight: 600;
 `

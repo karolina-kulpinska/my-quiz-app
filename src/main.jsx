@@ -7,14 +7,17 @@ import App from "./App"
 import { theme } from "./theme"
 import { GlobalStyle } from "./GlobalStyle"
 import { store, persistor } from "./store"
+import { AdProvider } from "./context/AdContext"
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
     <Provider store={store}>
       <PersistGate loading={null} persistor={persistor}>
         <ThemeProvider theme={theme}>
-          <GlobalStyle />
-          <App />
+          <AdProvider>
+            <GlobalStyle />
+            <App />
+          </AdProvider>
         </ThemeProvider>
       </PersistGate>
     </Provider>

@@ -2,7 +2,7 @@ import styled from "styled-components"
 
 export const BannerWrapper = styled.header`
   width: 100%;
-  padding: ${({ theme }) => theme.spacing(8)} ${({ theme }) => theme.spacing(4)};
+  padding: ${({ theme }) => theme.spacing(5)} ${({ theme }) => theme.spacing(4)};
   background: linear-gradient(
     135deg,
     ${({ theme }) => theme.colors.primaryDark} 0%,
@@ -19,19 +19,19 @@ export const BannerWrapper = styled.header`
 `
 
 export const Title = styled.h1`
-  font-size: 3rem;
+  font-size: 1.75rem;
   margin: 0;
   font-weight: 700;
-  letter-spacing: -1px;
+  letter-spacing: -0.5px;
 
   @media (max-width: ${({ theme }) => theme.breakpoints.md}) {
-    font-size: 2rem;
+    font-size: 1.5rem;
   }
 `
 
 export const Subtitle = styled.p`
-  font-size: 1.2rem;
-  margin-top: ${({ theme }) => theme.spacing(2)};
+  font-size: 0.95rem;
+  margin-top: ${({ theme }) => theme.spacing(1.5)};
   opacity: 0.9;
-  max-width: 600px;
+  max-width: 500px;
 `

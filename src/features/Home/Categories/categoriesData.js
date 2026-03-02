@@ -215,6 +215,21 @@ export const categoriesData = [
     ],
   },
   {
+    id: 'chemia',
+    name: 'Chemia',
+    icon: '🧪',
+    count: '250+',
+    description: 'Budowa atomu, układ okresowy, reakcje i stechiometria',
+    hasLearningList: true,
+    subcategories: [
+      { id: 'budowa_atomu', name: 'Budowa atomu', key: 'budowa_atomu' },
+      { id: 'uklad_okresowy', name: 'Układ okresowy', key: 'uklad_okresowy' },
+      { id: 'zwiazki', name: 'Związki chemiczne', key: 'zwiazki' },
+      { id: 'stechiometria', name: 'Stechiometria', key: 'stechiometria' },
+      { id: 'reakcje', name: 'Reakcje chemiczne', key: 'reakcje' },
+    ],
+  },
+  {
     id: 'informatyka',
     name: 'Informatyka',
     icon: '💻',

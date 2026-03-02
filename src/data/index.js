@@ -13,6 +13,7 @@ import { wynalazcy } from "./wynalazcy"
 import { angielski } from "./angielski"
 import { hiszpanski } from "./hiszpanski"
 import { fizyka } from "./fizyka"
+import { chemia } from "./chemia"
 
 export const questionsDatabase = {
   1: math,
@@ -30,4 +31,5 @@ export const questionsDatabase = {
   angielski,
   hiszpanski,
   fizyka,
+  chemia,
 }
